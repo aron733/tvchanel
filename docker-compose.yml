@@ -5,8 +5,6 @@ services:
       dockerfile: Dockerfile
     container_name: tv-channel-worker
     restart: unless-stopped
-    env_file:
-      - .env
     environment:
       NODE_ENV: production
       PORT: "10000"
