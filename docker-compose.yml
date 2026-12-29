@@ -11,5 +11,9 @@ services:
     ports:
       - "10000:10000"
     volumes:
-      - ./public/hls:/app/public/hls
-      - ./cache:/app/cache
+      - hls_data:/app/public/hls
+      - cache_data:/app/cache
+
+volumes:
+  hls_data:
+  cache_data:
