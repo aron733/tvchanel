@@ -226,7 +226,7 @@ async function buildFilterGraph({ channelLogoUrl, showLogoUrl, showName, width, 
     `[${adEdge}]drawbox=x=0:y=${adY}:w=${adAccentW}:h=${adH}:color=0xFF3158@1:t=fill:enable='${adEnable}'[${adAccent}]`
   );
   filterParts.push(
-    `[${adAccent}]drawtext=fontfile=${FONT_PATH}:text='VOKOUMA TV':fontcolor=white:fontsize=${Math.max(13, Math.round(height * 0.031))}:x=${adPad}:y=${adY + Math.round(adH * 0.14)}:borderw=0:enable='${adEnable}'[${adTitle}]`
+    `[${adAccent}]drawtext=fontfile=${FONT_PATH}:text='VOKOUMA TV  %{localtime\:%H\:%M\:%S}':fontcolor=white:fontsize=${Math.max(13, Math.round(height * 0.031))}:x=${adPad}:y=${adY + Math.round(adH * 0.14)}:borderw=0:enable='${adEnable}'[${adTitle}]`
   );
   filterParts.push(
     `[${adTitle}]drawtext=fontfile=${FONT_PATH}:text='VOTRE CHAINE VOKOUMA TV':fontcolor=0xFF6B8B:fontsize=${Math.max(10, Math.round(height * 0.023))}:x=${adPad}:y=${adY + Math.round(adH * 0.57)}:borderw=0:enable='${adEnable}'[vout]`
