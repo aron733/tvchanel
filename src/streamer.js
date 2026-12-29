@@ -215,7 +215,7 @@ async function buildFilterGraph({ channelLogoUrl, showLogoUrl, showName, width, 
   const adAccent = "adaccent";
   const adTitle = "adtitle";
   const adSubtitle = "adsubtitle";
-  const adEnable = "between(mod(t,180),0,12)";
+  const adEnable = "1";
   filterParts.push(
     `[vout]drawbox=x=0:y=${adY}:w=${width}:h=${adH}:color=0x090B14@0.92:t=fill:enable='${adEnable}'[${adBase}]`
   );
