@@ -4,7 +4,13 @@
   "epoch": "2026-01-01T00:00:00Z",
   "shows": [
     {
-      "name": "Authorized Programme 1",
+      "name": "Clodo (1971)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/clodo_vokyvo.mp4",
+      "duration": 1967
+    },
+    {
+      "name": "Sintel (2010)",
       "logo": "",
       "video_url": "https://tv.vokyvo.com/sintel_full.mkv",
       "duration": 888

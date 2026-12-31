@@ -1,0 +1,25 @@
+{
+  "channel_name": "VOKYVO TV",
+  "channel_logo": "https://tv.vokyvo.com/brand/logo.png",
+  "epoch": "2026-01-01T00:00:00Z",
+  "shows": [
+    {
+      "name": "Clodo (1971)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/clodo_vokyvo.mp4",
+      "duration": 1967
+    },
+    {
+      "name": "Sintel (2010)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/sintel_full.mkv",
+      "duration": 888
+    },
+    {
+      "name": "Pub VOKYVO TV",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/pub_vokyvo_v2.mp4",
+      "duration": 10
+    }
+  ]
+}
