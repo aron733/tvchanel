@@ -6,14 +6,14 @@
     {
       "name": "Authorized Programme 1",
       "logo": "",
-      "video_url": "https://files-sample.com/files/video/sample_720p_with_audio.mp4",
-      "duration": 10
+      "video_url": "https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4",
+      "duration": 52
     },
     {
       "name": "Authorized Programme 2",
       "logo": "",
-      "video_url": "https://files-sample.com/files/video/sample_720p_with_audio.mp4",
-      "duration": 10
+      "video_url": "https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4",
+      "duration": 52
     }
   ]
 }
