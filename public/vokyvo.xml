@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="VOKYVO TV">
+  <channel id="vokyvo">
+    <display-name>VOKYVO TV</display-name>
+    <icon src="https://tv.vokyvo.com/brand/logo.png"/>
+  </channel>
+  <programme start="20261231120000 +0000" stop="20261231121448 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231121448 +0000" stop="20261231122936 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231122936 +0000" stop="20261231124424 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231124424 +0000" stop="20261231125912 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231125912 +0000" stop="20261231131400 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231131400 +0000" stop="20261231132848 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231132848 +0000" stop="20261231134336 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231134336 +0000" stop="20261231135824 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231135824 +0000" stop="20261231141312 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231141312 +0000" stop="20261231142800 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231142800 +0000" stop="20261231144248 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231144248 +0000" stop="20261231145736 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231145736 +0000" stop="20261231151224 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231151224 +0000" stop="20261231152712 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231152712 +0000" stop="20261231154200 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231154200 +0000" stop="20261231155648 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231155648 +0000" stop="20261231161136 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231161136 +0000" stop="20261231162624 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231162624 +0000" stop="20261231164112 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231164112 +0000" stop="20261231165600 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231165600 +0000" stop="20261231171048 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231171048 +0000" stop="20261231172536 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231172536 +0000" stop="20261231174024 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231174024 +0000" stop="20261231175512 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231175512 +0000" stop="20261231181000 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231181000 +0000" stop="20261231182448 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231182448 +0000" stop="20261231183936 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231183936 +0000" stop="20261231185424 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231185424 +0000" stop="20261231190912 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231190912 +0000" stop="20261231192400 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231192400 +0000" stop="20261231193848 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231193848 +0000" stop="20261231195336 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231195336 +0000" stop="20261231200824 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231200824 +0000" stop="20261231202312 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231202312 +0000" stop="20261231203800 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231203800 +0000" stop="20261231205248 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231205248 +0000" stop="20261231210736 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231210736 +0000" stop="20261231212224 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231212224 +0000" stop="20261231213712 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231213712 +0000" stop="20261231215200 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231215200 +0000" stop="20261231220648 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231220648 +0000" stop="20261231222136 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231222136 +0000" stop="20261231223624 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231223624 +0000" stop="20261231225112 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231225112 +0000" stop="20261231230600 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231230600 +0000" stop="20261231232048 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+  <programme start="20261231232048 +0000" stop="20261231233536 +0000" channel="vokyvo">
+    <title>Authorized Programme 1</title>
+  </programme>
+  <programme start="20261231233536 +0000" stop="20261231235024 +0000" channel="vokyvo">
+    <title>Authorized Programme 2</title>
+  </programme>
+</tv>

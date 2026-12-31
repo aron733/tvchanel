@@ -1,3 +1,0 @@
-#EXTM3U url-tvg="https://tv.vokyvo.com/vokouma.xml"
-#EXTINF:-1 tvg-id="vokouma" tvg-name="VOKYVO TV" tvg-logo="https://tv.vokyvo.com/brand/logo.png" group-title="VOKYVO",VOKYVO TV
-https://tv.vokyvo.com/live/stream.m3u8

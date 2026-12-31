@@ -192,16 +192,16 @@ async function buildFilterGraph({ channelLogoUrl, showLogoUrl, showName, width, 
   const accent = "nowaccent";
 
   filterParts.push(
-    `[${lastVideoLabel}]drawbox=x=${plateX}:y=${marginY}:w=${plateW}:h=${plateH}:color=0x111111@0.78:t=fill[${base}]`
+    `[${lastVideoLabel}]drawbox=x=${plateX}:y=${marginY}:w=${plateW}:h=${plateH}:color=0x140D26@0.78:t=fill[${base}]`
   );
   filterParts.push(
     `[${base}]null[${edge}]`
   );
   filterParts.push(
-    `[${edge}]drawbox=x=${plateX}:y=${marginY}:w=4:h=${plateH}:color=0xE52435@1:t=fill[${accent}]`
+    `[${edge}]drawbox=x=${plateX}:y=${marginY}:w=4:h=${plateH}:color=0xA855F7@1:t=fill[${accent}]`
   );
   filterParts.push(
-    `[${accent}]drawtext=fontfile=${FONT_PATH}:text='NOW ➤ ${escapeDrawtext(showName)}':fontcolor=white:fontsize=${nowFont}:borderw=1:bordercolor=0x111111@0.85:x=${plateX + Math.round(width * 0.014)}:y=${marginY + Math.round(plateH * 0.18)}[vout]`
+    `[${accent}]drawtext=fontfile=${FONT_PATH}:text='NOW ➤ ${escapeDrawtext(showName)}':fontcolor=white:fontsize=${nowFont}:borderw=1:bordercolor=0x140D26@0.85:x=${plateX + Math.round(width * 0.014)}:y=${marginY + Math.round(plateH * 0.18)}[vout]`
   );
 
   // Bottom promo strip is genuinely intermittent: the background and both text
@@ -217,19 +217,20 @@ async function buildFilterGraph({ channelLogoUrl, showLogoUrl, showName, width, 
   const adSubtitle = "adsubtitle";
   const adEnable = "1";
   filterParts.push(
-    `[vout]drawbox=x=0:y=${adY}:w=${width}:h=${adH}:color=0x090B14@0.92:t=fill:enable='${adEnable}'[${adBase}]`
+    `[vout]drawbox=x=0:y=${adY}:w=${width}:h=${adH}:color=0x0F0A1F@0.92:t=fill:enable='${adEnable}'[${adBase}]`
   );
   filterParts.push(
-    `[${adBase}]drawbox=x=0:y=${adY}:w=${width}:h=2:color=0xFF3158@1:t=fill:enable='${adEnable}'[${adEdge}]`
+    `[${adBase}]drawbox=x=0:y=${adY}:w=${width}:h=2:color=0x3B82F6@1:t=fill:enable='${adEnable}'[${adEdge}]`
   );
   filterParts.push(
-    `[${adEdge}]drawbox=x=0:y=${adY}:w=${adAccentW}:h=${adH}:color=0xFF3158@1:t=fill:enable='${adEnable}'[${adAccent}]`
+    `[${adEdge}]drawbox=x=0:y=${adY}:w=${adAccentW}:h=${adH}:color=0x3B82F6@1:t=fill:enable='${adEnable}'[${adAccent}]`
   );
   filterParts.push(
-    `[${adAccent}]drawtext=fontfile=${FONT_PATH}:text='VOKOUMA TV':fontcolor=white:fontsize=${Math.max(13, Math.round(height * 0.031))}:x=${adPad}:y=${adY + Math.round(adH * 0.14)}:borderw=0:enable='${adEnable}'[${adTitle}]`
+    `[${adAccent}]drawtext=fontfile=${FONT_PATH}:text='VOKYVO TV':fontcolor=white:fontsize=${Math.max(13, Math.round(height * 0.031))}:x=${adPad}:y=${adY + Math.round(adH * 0.14)}:borderw=0:enable='${adEnable}'[${adTitle}]`
   );
   filterParts.push(
-    `[${adTitle}]drawtext=fontfile=${FONT_PATH}:text='VOTRE CHAINE VOKOUMA TV':fontcolor=0xFF6B8B:fontsize=${Math.max(10, Math.round(height * 0.023))}:x=${adPad}:y=${adY + Math.round(adH * 0.57)}:borderw=0:enable='${adEnable}'[vout]`
+    `[${adTitle}]drawtext=fontfile=${FONT_PATH}:text='VOTRE CHAINE VOKYVO TV':fontcolor=0xC084FC:fontsize=${Math.max(10, Math.round(height * 0.023))}:x=${adPad}:y=${adY + Math.round(adH * 0.57)}:borderw=0:enable='${adEnable}'[adTimeIn]`,
+    `[adTimeIn]drawtext=fontfile=${FONT_PATH}:textfile=/tmp/vokyvo_time.txt:reload=1:fontcolor=0xC084FC:fontsize=${Math.max(12, Math.round(height * 0.028))}:x=w-54-tw/2:y=78:borderw=1:bordercolor=0x0F0A1F@0.85:enable='${adEnable}'[vout]`
   );
 
   return { filterComplex: filterParts.join(";"), extraInputs: inputs };

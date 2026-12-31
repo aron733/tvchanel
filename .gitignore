@@ -5,3 +5,5 @@ public/hls/*
 cache/*
 !cache/.gitkeep
 npm-debug.log*
+public/*.mkv
+public/*.mp4
