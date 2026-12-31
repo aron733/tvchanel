@@ -192,16 +192,16 @@ async function buildFilterGraph({ channelLogoUrl, showLogoUrl, showName, width, 
   const accent = "nowaccent";
 
   filterParts.push(
-    `[${lastVideoLabel}]drawbox=x=${plateX}:y=${marginY}:w=${plateW}:h=${plateH}:color=0x140D26@0.78:t=fill[${base}]`
+    `[${lastVideoLabel}]drawbox=x='if(lt(mod(t,120),0.6),${plateX}-${plateW}+${plateW}*(mod(t,120)/0.6),if(lt(mod(t,120),10),${plateX},${plateX}-${plateW}*((mod(t,120)-10)/0.6)))':y=${marginY}:w=${plateW}:h=${plateH}:color=0x140D26@0.78:t=fill:enable='lt(mod(t,120),11.2)'[${base}]`
   );
   filterParts.push(
     `[${base}]null[${edge}]`
   );
   filterParts.push(
-    `[${edge}]drawbox=x=${plateX}:y=${marginY}:w=4:h=${plateH}:color=0xA855F7@1:t=fill[${accent}]`
+    `[${edge}]drawbox=x='if(lt(mod(t,120),0.6),${plateX}-${plateW}+${plateW}*(mod(t,120)/0.6),if(lt(mod(t,120),10),${plateX},${plateX}-${plateW}*((mod(t,120)-10)/0.6)))':y=${marginY}:w=4:h=${plateH}:color=0xA855F7@1:t=fill:enable='lt(mod(t,120),11.2)'[${accent}]`
   );
   filterParts.push(
-    `[${accent}]drawtext=fontfile=${FONT_PATH}:text='NOW ➤ ${escapeDrawtext(showName)}':fontcolor=white:fontsize=${nowFont}:borderw=1:bordercolor=0x140D26@0.85:x=${plateX + Math.round(width * 0.014)}:y=${marginY + Math.round(plateH * 0.18)}[vout]`
+    `[${accent}]drawtext=fontfile=${FONT_PATH}:text='NOW ➤ ${escapeDrawtext(showName)}':fontcolor=white:fontsize=${nowFont}:borderw=1:bordercolor=0x140D26@0.85:x='if(lt(mod(t,120),0.6),${plateX + Math.round(width * 0.014)}-${plateW}+${plateW}*(mod(t,120)/0.6),if(lt(mod(t,120),10),${plateX + Math.round(width * 0.014)},${plateX + Math.round(width * 0.014)}-${plateW}*((mod(t,120)-10)/0.6)))':y=${marginY + Math.round(plateH * 0.18)}:enable='lt(mod(t,120),11.2)'[vout]`
   );
 
   // Bottom promo strip is genuinely intermittent: the background and both text
