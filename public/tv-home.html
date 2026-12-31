@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VOKYVO TV — Chaîne en direct 24/7</title>
+  <meta name="description" content="VOKYVO TV est la chaîne TV en direct de l'écosystème VOKYVO. Flux HLS 24/7, disponible via M3U pour IPTVnator, VLC et TiviMate.">
+  <link rel="canonical" href="https://tv.vokyvo.com/">
+  <style>
+    :root { --bg:#0F0A1F; --card:#17102B; --accent:#A855F7; --cyan:#3B82F6; --light:#C084FC; --text:#F3E8FF; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:system-ui,sans-serif; background:radial-gradient(circle at top,#1E1238,var(--bg)); color:var(--text); min-height:100vh; display:flex; flex-direction:column; align-items:center; padding:30px 20px; }
+    header { text-align:center; margin-bottom:20px; }
+    h1 { font-size:2rem; background:linear-gradient(90deg,var(--accent),var(--cyan)); -webkit-background-clip:text; color:transparent; }
+    p.sub { color:var(--light); margin-top:6px; font-size:.95rem; }
+    .player { width:100%; max-width:900px; background:#000; border-radius:14px; overflow:hidden; border:1px solid rgba(168,85,247,.35); margin-bottom:20px; aspect-ratio:16/9; }
+    video { width:100%; height:100%; }
+    .links { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:20px; }
+    .links a { color:#fff; text-decoration:none; padding:8px 14px; border-radius:8px; background:linear-gradient(90deg,var(--accent),var(--cyan)); font-weight:600; font-size:.9rem; }
+    footer { margin-top:auto; padding:18px 12px; text-align:center; font-size:13px; color:#C084FC; border-top:1px solid rgba(168,85,247,.3); width:100%; }
+    footer .eco { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:8px; }
+    footer .eco a { color:#C084FC; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>VOKYVO TV</h1>
+    <p class="sub">Chaîne TV en direct 24/7 — HLS / IPTV</p>
+  </header>
+  <div class="player">
+    <video id="video" controls autoplay muted playsinline></video>
+  </div>
+  <div class="links">
+    <a href="https://tv.vokyvo.com/live/stream.m3u8">Flux .m3u8</a>
+    <a href="https://tv.vokyvo.com/vokyvo.m3u">Playlist .m3u</a>
+    <a href="https://tv.vokyvo.com/vokyvo.xml">EPG .xml</a>
+    <a href="https://tv.vokyvo.com/dashboard">Dashboard</a>
+  </div>
+  <footer>
+    <div class="eco">
+      <a href="https://vokyvo.com">VOKYVO App</a>
+      <a href="https://terminal.vokyvo.com">Terminal</a>
+      <a href="https://console.vokyvo.com">Console API</a>
+      <a href="https://tv.vokyvo.com">VOKYVO TV</a>
+      <a href="https://org.vokyvo.com">Écosystème</a>
+    </div>
+    <div>© 2026 VOKYVO — Built in Ouagadougou for everyone everywhere</div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+  <script>
+    const video = document.getElementById('video');
+    const src = 'https://tv.vokyvo.com/live/stream.m3u8';
+    if (Hls.isSupported()) {
+      const hls = new Hls({ lowLatencyMode: true });
+      hls.loadSource(src);
+      hls.attachMedia(video);
+    } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+      video.src = src;
+    }
+  </script>
+</body>
+</html>
