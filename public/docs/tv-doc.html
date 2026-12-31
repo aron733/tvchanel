@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VOKYVO TV — Documentation</title>
+<style>body{font-family:system-ui,sans-serif;background:#0F0A1F;color:#F3E8FF;padding:40px 20px;max-width:900px;margin:auto;line-height:1.6}h1,h2{background:linear-gradient(90deg,#A855F7,#3B82F6);-webkit-background-clip:text;color:transparent}code,pre{background:#17102B;border:1px solid #2a1a4a;border-radius:8px;padding:2px 6px;color:#C084FC}pre{padding:16px;overflow:auto}a{color:#3B82F6}table{width:100%;border-collapse:collapse;margin:12px 0}th,td{border-bottom:1px solid #2a1a4a;padding:8px;text-align:left;font-size:.95rem}</style></head><body>
+<h1>VOKYVO TV — Documentation</h1>
+<p>Chaîne TV en direct 24/7 (HLS), playlist IPTV et EPG.</p>
+<h2>Flux &amp; liens</h2>
+<table><tr><th>Ressource</th><th>URL</th></tr>
+<tr><td>Flux HLS</td><td><code>https://tv.vokyvo.com/live/stream.m3u8</code></td></tr>
+<tr><td>Playlist IPTV (.m3u)</td><td><code>https://tv.vokyvo.com/vokyvo.m3u</code></td></tr>
+<tr><td>EPG (.xml)</td><td><code>https://tv.vokyvo.com/vokyvo.xml</code></td></tr>
+<tr><td>Logo</td><td><code>https://tv.vokyvo.com/brand/logo.png</code></td></tr></table>
+<h2>Programme</h2>
+<p>Sintel (2010), Pub VOKYVO TV, Clodo (1971) — boucle automatique, durée et ordre gérés dans <code>schedule.json</code>.</p>
+<h2>Lecture</h2>
+<ul><li><strong>VLC</strong> : Média → Ouvrir un flux réseau → l'URL du flux.</li><li><strong>IPTVnator</strong> : ajouter la playlist <code>vokyvo.m3u</code>.</li><li><strong>Navigateur</strong> : page d'accueil <code>https://tv.vokyvo.com</code> (lecteur HLS intégré).</li></ul>
+<h2>Direction (plus tard)</h2>
+<p>Ingestion RTMP (OBS) via MediaMTX pour passer en direct sur la chaîne.</p>
+<p><a href="https://org.vokyvo.com">← Écosystème VOKYVO</a></p>
+</body></html>
