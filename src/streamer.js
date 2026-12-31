@@ -229,7 +229,7 @@ async function buildFilterGraph({ channelLogoUrl, showLogoUrl, showName, width, 
     `[${adAccent}]drawtext=fontfile=${FONT_PATH}:text='VOKYVO TV':fontcolor=white:fontsize=${Math.max(13, Math.round(height * 0.031))}:x=${adPad}:y=${adY + Math.round(adH * 0.14)}:borderw=0:enable='${adEnable}'[${adTitle}]`
   );
   filterParts.push(
-    `[${adTitle}]drawtext=fontfile=${FONT_PATH}:text='VOTRE CHAINE VOKYVO TV':fontcolor=0xC084FC:fontsize=${Math.max(10, Math.round(height * 0.023))}:x=${adPad}:y=${adY + Math.round(adH * 0.57)}:borderw=0:enable='${adEnable}'[adTimeIn]`,
+    `[${adTitle}]drawtext=fontfile=${FONT_PATH}:textfile=/tmp/vokyvo_ticker.txt:reload=1:fontcolor=0xC084FC:fontsize=${Math.max(10, Math.round(height * 0.023))}:x='w-mod(t*60\,w+tw)':y=${adY + Math.round(adH * 0.57)}:borderw=0:enable='${adEnable}'[adTimeIn]`,
     `[adTimeIn]drawtext=fontfile=${FONT_PATH}:textfile=/tmp/vokyvo_time.txt:reload=1:fontcolor=0xC084FC:fontsize=${Math.max(12, Math.round(height * 0.028))}:x=w-54-tw/2:y=78:borderw=1:bordercolor=0x0F0A1F@0.85:enable='${adEnable}'[vout]`
   );
 
