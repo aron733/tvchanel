@@ -5,13 +5,13 @@
   "shows": [
     {
       "name": "Authorized Programme 1",
-      "logo": "https://tv.vokyvo.com/brand/logo.png",
+      "logo": "",
       "video_url": "https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4",
       "duration": 52
     },
     {
       "name": "Authorized Programme 2",
-      "logo": "https://tv.vokyvo.com/brand/logo.png",
+      "logo": "",
       "video_url": "https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4",
       "duration": 52
     }
