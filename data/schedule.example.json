@@ -6,13 +6,13 @@
     {
       "name": "Authorized Programme 1",
       "logo": "",
-      "video_url": "https://example.com/replace-with-authorized-video-1.mp4",
+      "video_url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
       "duration": 1800
     },
     {
       "name": "Authorized Programme 2",
       "logo": "",
-      "video_url": "https://example.com/replace-with-authorized-video-2.mp4",
+      "video_url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
       "duration": 1800
     }
   ]
