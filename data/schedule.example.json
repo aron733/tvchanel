@@ -6,13 +6,13 @@
     {
       "name": "Authorized Programme 1",
       "logo": "",
-      "video_url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+      "video_url": "https://files-sample.com/files/video/sample_720p_with_audio.mp4",
       "duration": 10
     },
     {
       "name": "Authorized Programme 2",
       "logo": "",
-      "video_url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+      "video_url": "https://files-sample.com/files/video/sample_720p_with_audio.mp4",
       "duration": 10
     }
   ]
