@@ -20,6 +20,30 @@
       "logo": "",
       "video_url": "https://tv.vokyvo.com/pub_vokyvo_v2.mp4",
       "duration": 10
+    },
+    {
+      "name": "Agent 327 (2017)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/agent327.mp4",
+      "duration": 232
+    },
+    {
+      "name": "Cosmos Laundromat (2015)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/cosmos_laundromat.mp4",
+      "duration": 731
+    },
+    {
+      "name": "Sprite Fright (2021)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/sprite_fright.mp4",
+      "duration": 630
+    },
+    {
+      "name": "Tears of Steel (2012)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/tears_of_steel.mp4",
+      "duration": 736
     }
   ]
 }

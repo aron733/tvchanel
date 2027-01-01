@@ -1,12 +1,49 @@
 {
   "channel_name": "VOKYVO TV",
-  "channel_logo": "https://raw.githubusercontent.com/aron733/tvchanel/main/public/brand/logo.png",
-  "epoch": "2026-12-29T00:00:00.000Z",
+  "channel_logo": "https://tv.vokyvo.com/brand/logo.png",
+  "epoch": "2026-01-01T00:00:00Z",
   "shows": [
     {
-      "name": "Big Buck Bunny",
+      "name": "Clodo (1971)",
       "logo": "",
-      "video_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+      "video_url": "https://tv.vokyvo.com/clodo_vokyvo.mp4",
+      "duration": 1967
+    },
+    {
+      "name": "Sintel (2010)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/sintel_full.mkv",
+      "duration": 888
+    },
+    {
+      "name": "Pub VOKYVO TV",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/pub_vokyvo_v2.mp4",
+      "duration": 10
+    },
+    {
+      "name": "Agent 327 (2017)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/agent327.mp4",
+      "duration": 232
+    },
+    {
+      "name": "Cosmos Laundromat (2015)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/cosmos_laundromat.mp4",
+      "duration": 731
+    },
+    {
+      "name": "Sprite Fright (2021)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/sprite_fright.mp4",
+      "duration": 630
+    },
+    {
+      "name": "Tears of Steel (2012)",
+      "logo": "",
+      "video_url": "https://tv.vokyvo.com/tears_of_steel.mp4",
+      "duration": 736
     }
   ]
 }
